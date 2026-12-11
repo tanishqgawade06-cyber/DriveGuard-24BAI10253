@@ -31,7 +31,7 @@ Designed as a modern full-stack application, the project features a Python/FastA
 ### Installation (Local Development)
 1. **Clone the repository:**
    ```bash
-  (https://github.com/tanishqgawade06-cyber/DriveGuard-24BAI10253.git)
+   https://github.com/tanishqgawade06-cyber/DriveGuard-24BAI10253.git 
    ```
 
 2. **Setup Python Environment:**
