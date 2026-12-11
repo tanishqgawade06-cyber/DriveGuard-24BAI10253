@@ -31,8 +31,7 @@ Designed as a modern full-stack application, the project features a Python/FastA
 ### Installation (Local Development)
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/anshere0/CV-24BAI10709-DriveGuard.git
-   cd DriveGuard
+  (https://github.com/tanishqgawade06-cyber/DriveGuard-24BAI10253.git)
    ```
 
 2. **Setup Python Environment:**
